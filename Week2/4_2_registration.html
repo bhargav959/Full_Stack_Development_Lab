@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>User Registration</title></head>
+<body>
+<h1>User Registration</h1>
+
+<form action="#" method="post">
+
+  <fieldset>
+    <legend>Personal Details</legend>
+
+    <p>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required aria-required="true">
+    </p>
+    <p>
+      <label for="email">Email:</label>
+      <!-- type="email" checks the email format automatically -->
+      <input type="email" id="email" name="email" required aria-required="true">
+    </p>
+    <p>
+      <label for="pass">Password (min 6 characters):</label>
+      <input type="password" id="pass" name="pass" minlength="6" required aria-required="true">
+    </p>
+    <p>
+      <label for="cpass">Confirm Password:</label>
+      <input type="password" id="cpass" name="cpass" minlength="6" required aria-required="true">
+    </p>
+    <p>
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required aria-required="true">
+    </p>
+  </fieldset>
+
+  <fieldset>
+    <legend>Gender</legend>
+    <input type="radio" id="m" name="gender" value="male" required>
+    <label for="m">Male</label>
+    <input type="radio" id="f" name="gender" value="female">
+    <label for="f">Female</label>
+    <input type="radio" id="o" name="gender" value="other">
+    <label for="o">Other</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Skills</legend>
+    <input type="checkbox" id="s1" name="skills" value="html"><label for="s1">HTML</label>
+    <input type="checkbox" id="s2" name="skills" value="css"><label for="s2">CSS</label>
+    <input type="checkbox" id="s3" name="skills" value="js"><label for="s3">JavaScript</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Other</legend>
+    <p>
+      <label for="country">Country:</label>
+      <select id="country" name="country" required aria-required="true">
+        <option value="">-- Select --</option>
+        <option>India</option>
+        <option>USA</option>
+        <option>UK</option>
+      </select>
+    </p>
+    <p>
+      <label for="photo">Profile photo:</label>
+      <input type="file" id="photo" name="photo" accept="image/*">
+    </p>
+  </fieldset>
+
+  <p>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </p>
+</form>
+</body>
+</html>
