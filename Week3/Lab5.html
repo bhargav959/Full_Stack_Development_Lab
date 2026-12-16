@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Week 3 Lab 5</title>
+</head>
+<style>
+    h1 {
+        color: darkolivegreen;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    }
+
+    button {
+        background-color: tomato;
+        color: whitesmoke;
+        border: none;
+        border-radius: 20px;
+        padding: 15px 30px;
+        transition: background-color 0.3s;
+    }
+
+    button:hover {
+        background-color: darkolivegreen;
+    }
+
+    #spin {
+        width: 100px;
+        height: 100px;
+        margin: 50px;
+        background-color: brown;
+        animation: rotate 2s linear infinite;
+    }
+
+    @keyframes rotate {
+        from {
+            transform: rotate(0deg);
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+</style>
+
+<body>
+    <h1>Lab 5</h1>
+    <p>This is Lab 5 of Week 3</p>
+    <button>Hover Me</button>
+    <div id="spin"></div>
+</body>
+
+</html>
