@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Lab 3 Week 3</title>
+</head>
+<style>
+    #list1 {
+        border: 2px dotted black;
+        border-radius: 20px;
+        padding: 50px;
+        margin-right: 5px;
+        box-sizing: border-box;
+        position: static;
+    }
+    
+    #list2 {
+        border: 2px dotted black;
+        border-radius: 20px;
+        padding: 50px;
+        margin-right: 5px;
+        position: relative;
+        top: 50px;
+        left: 50px;
+    }
+    
+    #list3 {
+        border: 2px dotted black;
+        border-radius: 20px;
+        padding: 50px;
+        margin-right: 5px;
+    }
+    
+    #box {
+        display: flex;
+    }
+    
+    img {
+        float: left;
+    }
+    
+    #siderbar {
+        background: brown;
+        flex: 0 0 250px;
+    }
+    
+    #fluida {
+        display: flex;
+        position: relative;
+    }
+    
+    header {
+        position: sticky;
+        background: green;
+    }
+</style>
+
+<body>
+    <header>
+        Lab 3 of Week 3
+    </header>
+    <div id="fluida">
+        <aside id="siderbar">Fixed Sidebar</aside>
+        <main>
+            <div id="box">
+                <div id="list1">
+                    <ol>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JAVA SCRIPT</li>
+                    </ol>
+
+                </div>
+                <div id="list2">
+                    <ul>
+                        <li class="li ">Amaravati</li>
+                        <li class="li ">Amritapuri</li>
+                        <li class="li ">Banglore</li>
+                        <li class="li ">Faridabad</li>
+                    </ul>
+                </div>
+                <div id="list3">
+                    <ol>
+                        <li>AIE-A</li>
+                        <li>AIE-B</li>
+                        <li>AIE-C</li>
+                    </ol>
+                </div>
+            </div>
+            <br><br><br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh-iPeCwQnxZdrxZAO_N1R6W4_22wdcX_5TFX12RFbvA&s=10">
+            <p>Commuting by train saves me time on rainy mornings.Instead of watching brake lights in traffic, I can read or clear out short messages before reaching the office. That predictable routine makes the start of the workday noticeably calmer.</p>
+        </main>
+
+    </div>
+</body>
+
+</html>
