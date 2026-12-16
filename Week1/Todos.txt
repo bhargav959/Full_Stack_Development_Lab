@@ -1,6 +1,15 @@
+<<<<<<< HEAD
 get coffegert sdgfvaedfsfgdfvehberdsfg
 dasf
 dfg
 asdf
 fdfsdg
 rynhga
+=======
+get coffegert sdgfvaedfsfgdfvehberdsfg
+dasf
+dfg
+asdf
+fdfsdg
+rynhga
+>>>>>>> 844bf222b95a5d0ce7c428bdb00e6a4f8795420b
