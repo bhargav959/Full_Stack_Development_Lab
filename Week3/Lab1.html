@@ -10,7 +10,11 @@
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
     }
     
-    p::before {
+    ol::first-letter {
+        font-size: small;
+    }
+    
+    h1::before {
         content: "@"
     }
     
@@ -35,7 +39,11 @@
     
     .li {
         color: tomato;
-        font-size: medium;
+    }
+    
+    .li:nth-child(even) {
+        color: azure;
+        font-style: italic;
     }
     
     #sce:hover {
