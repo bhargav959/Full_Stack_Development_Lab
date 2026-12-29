@@ -1,6 +1,6 @@
 Initialization
 First Message on readme.txt via main
 Second Message on readme.txt via feature-A
-Thrid Message on readme.txt via main
+Thrid Message on readme.txt via branch-y
 Fourth Message on readme.txt via main
 Fifth message via User2
