@@ -9,3 +9,8 @@ def save(tasks):
     json.dump(tasks, open(FILE, "w"))
 
 COMMANDS = {}
+def add(title):
+    save(load() + [title])
+    print("added:", title)
+
+COMMANDS["add"] = add
