@@ -14,4 +14,3 @@ def add(title):
     print("added:", title)
 
 COMMANDS["add"] = add
-"finish lab manual"
